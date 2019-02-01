@@ -1,21 +1,21 @@
-# Problem Defination
-####  Designers: Akshata.V.Unkal, Nandini.Gurram,  Pradeep.Mandre, Mayur.Javali.
-#### Clients: Deepa Madam
-#### Users:
+# **Problem Defination**
+#### **Designers**: Akshata.V.Unkal, Nandini.Gurram,  Pradeep.Mandre, Mayur.Javali.
+#### **Clients**:   Deepa Madam
+#### **Users**:
 ## Questions to client
 |**Questions such as**|
 |-----------------|
-|_Objectives_|
+|_**Objectives**_|
  |1.For which musical instrument do you want musical bot to play?|
  |2.How much should it cost?|
  |3.Do you prefer completely automated bot?|
  |4.Do you require any additional features to be added to your musical bot?|
  |5.Which type of music should the bot play?(melody)|
- |_Constraints_|
+ |_**Constraints**_|
  |6.How much should it cost?|
  |7.What should be the dimension of musical bot?|
  |8.What should be the memory capacity of musical bot?|
- |_Functions_|
+ |_**Functions**_|
 |9.How you want the bot to hold the flute?|
 
 ## Identify clients objectives
