@@ -6,14 +6,14 @@
 |**Questions such as**|
 |-----------------|
 |_Objectives_|
- |1.For which musical instruments do you want musical bot to play?|
- |2.How much does it cost?|
+ |1.For which musical instrument do you want musical bot to play?|
+ |2.How much should it cost?|
  |3.Do you prefer completely automated bot?|
  |4.Do you require any additional features to be added to your musical bot?|
  |5.Which type of music should the bot play?(melody)|
  |_Constraints_|
  |6.How much should it cost?|
- |7.What should be the size and shape of musical bot?|
+ |7.What should be the dimension of musical bot?|
  |8.What should be the memory capacity of musical bot?|
  |_Functions_|
 |9.How you want the bot to hold the flute?|
@@ -21,11 +21,11 @@
 ## Identify clients objectives
 |_Sl.No_|_Objectives_|
 |-------|------------|
-|1|The musical bot should be made safe|
-|2|It should be of reasonable cost.(Depending on the features)|
+|1|The musical bot should play flute.|
+|2|It should be of reasonable cost.(Depending on the features of bot)|
 |3|It should meet latest technology requirements.(Bluetooth connectivity,touch pad,voice regonition)|
 |4|It should support of music on mobile display.|
-|5|It should produce good quality of sound.(No harsh)|
+|5|It should produce good quality of sound.(no disturbance or harsh sound)|
 ## Pair-wise Comparison Chart
 |_Objectives_|Cost effective|Quality of sound|Latest technology|Score|
 |-------------|--------------|----------------|------------------|----|
@@ -43,7 +43,7 @@
 
 ## Problem definition version 1.1
 
-"Design a musical bot which should be safe and produce good quality of sound.
+"Design a musical bot which should play flute and produce good quality of sound.
 It should be cost effective supporting latest technology."
 
 ## **Constraints**
@@ -58,7 +58,7 @@ It should be cost effective supporting latest technology."
 
 ## Problem definition version 1.2
 
-  "Design a musical bot should be safe and produce good quality of sound.
+  "Design a musical bot which should play flute and produce good quality of sound.
  It should be cost effective supporting latest technology. 
 The cost of musical of bot should less than Rs.4000/-and its maximum weight should be 5 kg.
  The size should be less than 2 feet in  all dimensions and should store at least 5 different tunes."
@@ -73,8 +73,4 @@ The cost of musical of bot should less than Rs.4000/-and its maximum weight shou
 
 ## Problem definition version 1.3
 
-"Design an attractive musical bot which can play flute with good quality of sound.
-It should be cost effective, supporting latest technology like Bluetooth connectivity.
-It should accept data from user and play music of their choice.
-The cost of bot should be less than  Rs.4000/- and  its maximum weight should be 5 kg.
-The size of bot should be less than 2 feet in all dimensions and should store at least 5 tunes  "
+"Design an attractive musical bot which can play flute with good quality of sound. It should be cost effective, supporting latest technology like Bluetooth connectivity. It should accept data from user and play music of their choice. The cost of bot should be less than  Rs.4000/- and  its maximum weight should be 5 kg. The size of bot should be less than 2 feet in all dimensions and should store at least 5 tunes  "
