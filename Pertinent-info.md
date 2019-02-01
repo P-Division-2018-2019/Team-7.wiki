@@ -4,12 +4,19 @@
 #### 1.)Which all information sources we searched for ?
   - Search through internet, YouTube videos, online sites and present existing products.
 #### 2.)What are the existing solutions to the problems?
-  -
+  -Eighteenth century robot actually used breathing to play the flute.
+  -Toyato's musical robots which can copy actions of its master and repeat the same.
+  -Automatic flute player which is known to be first programmable machine where flute sounds are produced through hot steam.
+Inventor: Jacques de Vaucanson
 #### 3.)Which all DIY projects have we gone through?
   -
 #### 4.)Which all components do you feel are needed?
   -
 #### 5.)
-|sl. No.|Components/Parts used| Mechanism/Working principle involved|Links|
+|_**sl. No.**_|_**Components/Parts used**_|_**Mechanism/Working principle involved**_|_**Links**_|
+|---------|-----------------------|--------------------------------------|-------|
+|_|_electronics_|_Mechanical_|_|_|
+|---|----|---|------|---------|
+|1.|pipes|Elbows were attached to three separate pipes that led into chestwhich were connected with some weight to give out varying degrees of air, They are joied to trachea, continuing up the throat and there is widening for mouth inside which there is movable tongue|
 
 
