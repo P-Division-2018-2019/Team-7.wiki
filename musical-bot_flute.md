@@ -1,0 +1,79 @@
+# Designers: Akshata.V.Unkal, Nandini.Gurram,  Pradeep.Mandre, Mauyur.Javali
+# Clients: Deepa Madam
+# users:
+## Questions to client
+|**Questions such as**|
+|-----------------|
+|_Objectives_|
+ |1.For which musical instruments do you want musical bot to play?|
+ |2.How much does it cost?|
+ |3.Do you prefer completely automated bot?|
+ |4.Do you require any additional features to be added to your musical bot?|
+ |5.Which type of music should the bot play?(melody)|
+ |_Constraints_|
+ |6.How much should it cost?|
+ |7.What should be the size and shape of musical bot?|
+ |8.What should be the memory capacity of musical bot?|
+ |_Functions_|
+|9.How you want the bot to hold the flute?|
+
+## Identify clients objectives
+|_Sl.No_|_Objectives_|
+|-------|------------|
+|1|The musical bot should be made safe|
+|2|It should be of reasonable cost.(Depending on the features)|
+|3|It should meet latest technology requirements.(Bluetooth connectivity,touch pad,voice regonition)|
+|4|It should support of music on mobile display.|
+|5|It should produce good quality of sound.(No harsh)|
+## Pair-wise Comparison Chart
+|_Objectives_|Cost effective|Quality of sound|Latest technology|Score|
+|-------------|--------------|----------------|------------------|----|
+|Cost effective|***|0|1|1|
+|Quality of  sound|1|***|1|2|
+|Latest technology|0|0|***|0|
+
+## Objectives in order of decreasing value of importance
+
+ 1.Quality of sound.
+
+ 2.Cost effective.
+
+ 3.latest technology.
+
+## Problem definition version 1.1
+
+"Design a musical bot which should be safe and produce good quality of sound.
+It should be cost effective supporting latest technology and digital display"
+
+## **Constraints**
+
+1.The cost of musical bot should be less than Rs.4000/-
+
+2.Its maximum weight should be 5 kg.
+
+3.Its size should be less than 2 feet.(length,breadth,height<2 feet)
+
+4.It should store at least 5 different tunes.
+
+## Problem definition version 1.2
+
+  "Design a musical bot should be safe and produce good quality of sound.
+ It should be cost effective supporting latest technology. 
+The cost of musical of bot should less than Rs.4000/-and its maximum weight should be 5 kg.
+ The size should be less than 2 feet in  all dimensions and should store at least 5 different tunes."
+
+## **Functions**
+
+1.Musical bot should accept data from user.
+
+2.It should play music  of user's choice.
+
+3.It should hold the flute.
+
+## Problem definition version 1.3
+
+"Design an attractive musical bot which can play flute with good quality of sound.
+It should be cost effective, supporting latest technology like Bluetooth connectivity.
+It should accept data from user and play music of their choice.
+The cost of bot should be less than  Rs.4000/- and  its maximum weight should be 5 kg.
+The size of bot should be less than 2 feet in all dimensions and should store at least 5 tunes  "
