@@ -1,6 +1,6 @@
-# Designers: Akshata.V.Unkal, Nandini.Gurram,  Pradeep.Mandre, Mauyur.Javali
+# Designers: Akshata.V.Unkal, Nandini.Gurram,  Pradeep.Mandre, Mayur.Javali
 # Clients: Deepa Madam
-# users:
+# Users:
 ## Questions to client
 |**Questions such as**|
 |-----------------|
@@ -43,7 +43,7 @@
 ## Problem definition version 1.1
 
 "Design a musical bot which should be safe and produce good quality of sound.
-It should be cost effective supporting latest technology and digital display"
+It should be cost effective supporting latest technology."
 
 ## **Constraints**
 
