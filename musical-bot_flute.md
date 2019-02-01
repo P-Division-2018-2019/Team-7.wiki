@@ -1,5 +1,5 @@
 # **Problem Defination**
-#### **Designers**: Akshata.V.Unkal, Nandini.Gurram,  Pradeep.Mandre, Mayur.Javali.
+#### **Designers**: Akshata.V.Unkal, Nandini.Gurram,  Pradeep.Mandre, Mayur.S.Javali.
 #### **Clients**:   Deepa Madam
 #### **Users**:
 ## Questions to client
