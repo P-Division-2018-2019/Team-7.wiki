@@ -54,14 +54,14 @@ It should be cost effective supporting latest technology."
 
 3.Its size should be less than 2 feet.(length,breadth,height<2 feet)
 
-4.It should store at least 5 different tunes.
+4.It should play at least 5 different tunes.
 
 ## Problem definition version 1.2
 
   "Design a musical bot which should play flute and produce good quality of sound.
  It should be cost effective supporting latest technology. 
-The cost of musical of bot should less than Rs.4000/-and its maximum weight should be 5 kg.
- The size should be less than 2 feet in  all dimensions and should store at least 5 different tunes."
+The cost of musical bot should be less than Rs.4000/-and its maximum weight should be 5 kg.
+ The size should be less than 2 feet in  all dimensions and should play at least 5 different tunes."
 
 ## **Functions**
 
@@ -73,4 +73,4 @@ The cost of musical of bot should less than Rs.4000/-and its maximum weight shou
 
 ## Problem definition version 1.3
 
-"Design an attractive musical bot which can play flute with good quality of sound. It should be cost effective, supporting latest technology like Bluetooth connectivity. It should accept data from user and play music of their choice. The cost of bot should be less than  Rs.4000/- and  its maximum weight should be 5 kg. The size of bot should be less than 2 feet in all dimensions and should store at least 5 tunes  "
+"Design an attractive musical bot which can play flute with good quality of sound. It should be cost effective, supporting latest technology like Bluetooth connectivity. It should accept data from user and play music of their choice. The cost of bot should be less than  Rs.4000/- and  its maximum weight should be 5 kg. The size of bot should be less than 2 feet in all dimensions and should play at least 5 tunes  "
