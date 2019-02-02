@@ -13,7 +13,7 @@
  |5.Which type of music should the bot play?(melody)|
  |_**Constraints**_|
  |6.How much should it cost?|
- |7.What should be the dimension of musical bot?|
+ |7.What should be the dimensions of musical bot?|
  |8.What should be the memory capacity of musical bot?|
  |_**Functions**_|
 |9.How you want the bot to hold the flute?|
@@ -23,23 +23,23 @@
 |-------|------------|
 |1|The musical bot should play flute.|
 |2|It should be of reasonable cost.(Depending on the features of bot)|
-|3|It should meet latest technology requirements.(Bluetooth connectivity,touch pad,voice regonition)|
-|4|It should support of music on mobile display.|
+|3|It should meet latest technology requirements.(Bluetooth connectivity,touch pad,voice recognition)|
+|4|It should support music on mobile display.|
 |5|It should produce good quality of sound.(no disturbance or harsh sound)|
-## Pair-wise Comparison Chart
+## Pair-wise Comparison Chart.
 |_Objectives_|Cost effective|Quality of sound|Latest technology|Score|
 |-------------|--------------|----------------|------------------|----|
 |Cost effective|***|0|1|1|
-|Quality of  sound|1|***|1|2|
+|Quality of sound|1|***|1|2|
 |Latest technology|0|0|***|0|
 
-## Objectives in order of decreasing value of importance
+## Objectives in the order of decreasing value of importance.
 
  1.Quality of sound.
 
  2.Cost effective.
 
- 3.latest technology.
+ 3.Latest technology.
 
 ## Problem definition version 1.1
 
