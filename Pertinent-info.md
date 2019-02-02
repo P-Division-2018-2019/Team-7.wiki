@@ -1,5 +1,5 @@
 # Gathering Pertinent Information
-#### Before we moved on working on our need statement it was very important to have a deep knowledge on what we are building, what all the components should be involved in bot, how does it work. Firstly, we decided flute to be played by our musical bot. Then we continued with our research and gathering relevant and related information.   
+#### As we moved on working on our need statement it was very important to have a deep knowledge on what we are building, what all the components should be involved in bot, how does it work. Firstly, we decided flute to be played by our musical bot. Then we continued with our research and gathering relevant and related information.   
 
 #### 1.)Which all information sources we searched for ?
   - Search through internet, YouTube videos, online websites and present existing products.
