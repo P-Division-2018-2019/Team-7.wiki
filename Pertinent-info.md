@@ -10,7 +10,7 @@
 
   -Automatic flute player which is known to be first programmable machine where flute sounds are produced through hot steam.
 
-  -Nineth century Islamic instrument plays by itself.
+  -Ninth century Islamic instrument plays by itself.
    Inventor: Jacques de Vaucanson
 
 #### 3.)Which all DIY projects have we gone through?
