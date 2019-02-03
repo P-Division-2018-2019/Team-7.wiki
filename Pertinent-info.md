@@ -30,15 +30,12 @@
 |Sl.No|Components or Parts used |Mechanism/working Principle Identified|Links|
 |-----|-------------|-------------|--------|
 ||Electronics/Mechanical|||
+|1.|||https://youtu.be/J8-qwAzsvn4|
+|2.|||https://youtu.be/l99YeBOZ4Nw|
+|3.|||https://youtu.be/Bi65hZpZpoM|
+|4.||||
 
-#### 6.) Some watched videos, related to our need statement: 
-https://youtu.be/J8-qwAzsvn4
-
-https://youtu.be/l99YeBOZ4Nw
-
-https://youtu.be/Bi65hZpZpoM
-
-#### 7.) Images related to our need statement:
+#### 6.) Images related to our need statement:
 ![1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIeBEkC3HsM4OKGlr9R45e9i36h4mwm3jP-EOES8wt_6z7481gWQ)
 
 ![3](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQETUa2VLUWMo1u3hYXHsWRQoyDP-HAHrLQkBJDPhGUG52iaHnF)
