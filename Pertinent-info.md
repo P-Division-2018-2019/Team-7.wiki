@@ -30,10 +30,10 @@
 |Sl.No|Components or Parts used |Mechanism/working Principle Identified|Links|
 |-----|-------------|-------------|--------|
 ||Electronics/Mechanical|||
-|1.|||https://youtu.be/J8-qwAzsvn4|
-|2.|||https://youtu.be/l99YeBOZ4Nw|
-|3.|||https://youtu.be/Bi65hZpZpoM|
-|4.||||
+|1.|Flute|On the flute, the generator is the mouth hole edge against which the player's breath is directed. ... (The mechanisms on the outside of the flute are for the sole purpose of opening and closing the holes, and they have nothing to do with creating the sound.)|https://youtu.be/J8-qwAzsvn4|
+|2.|Servo motor|A servo motor is an electrical device which can push or rotate an object with great precision. If you want to rotate and object at some specific angles or distance, then you use servo motor. It is just made up of simple motor which run through servo mechanism. |https://youtu.be/l99YeBOZ4Nw|
+|3.|air blower|Air enters the center of a spinning impeller and is divided between the impeller's vanes. As the impeller turns, it accelerates the air outwards using centrifugal force. This high-velocity air is then diffused and slowed down in the surrounding blower housing to create pressure.|https://youtu.be/Bi65hZpZpoM|
+|4.|arduino|The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button. This contains all the required support needed for microcontroller.|https://youtu.be/kiNDPIjYhZE|
 
 #### 6.) Images related to our need statement:
 ![1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIeBEkC3HsM4OKGlr9R45e9i36h4mwm3jP-EOES8wt_6z7481gWQ)
