@@ -27,8 +27,8 @@
 *connecting wires.
 
 #### 5.)Information collected by various source
-|Sl.No|Components or Parts used |Mechanism/working Principle Identified|Links|
-|-----|-------------|-------------|--------|
+|Sl.No|          Components or Parts used             |Mechanism/working Principle Identified|Links|
+|-----|-----------------------------------------------|-------------|--------|
 ||Electronics/Mechanical|||
 |1.|Flute|On the flute, the generator is the mouth hole edge against which the player's breath is directed. ... (The mechanisms on the outside of the flute are for the sole purpose of opening and closing the holes, and they have nothing to do with creating the sound.)|https://youtu.be/J8-qwAzsvn4|
 |2.|Servo motor|A servo motor is an electrical device which can push or rotate an object with great precision. If you want to rotate and object at some specific angles or distance, then you use servo motor. It is just made up of simple motor which run through servo mechanism. |https://youtu.be/l99YeBOZ4Nw|
