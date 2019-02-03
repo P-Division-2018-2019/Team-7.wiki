@@ -27,12 +27,9 @@
 *connecting wires.
 
 #### 5.)Information collected by various source
- 
-|_**Sl. No.**_|_**Components/Parts used**_|_**Mechanism/Working principle involved**_|_**Links**_|
-|---------|-----------------------|--------------------------------------|-------|
-|_|_**electronics**_|_**Mechanical**_|_|
-|1.|**pipes**|Elbows were attached to three separate pipes that led into chest which are connected with some weight to give out varying degrees of air, They are joined to trachea, continuing up the throat and there is widening for mouth inside which there is movable tongue|
-|2.||The air pushed by the hydraulic pump is compressed in a sphere to power a flute with nine holes. The holes are opened and closed by eight levers, the ends of which make contact with the fixed raised pins arranged on the lateral surface of a revolving cylinder so as to produce a well-known melody.|
+|Sl.No|Components or Parts used |Mechanism/working Principle Identified|Links|
+|-----|-------------|-------------|--------|
+||Electronics/Mechanical|||
 
 #### 6.) Some watched videos, related to our need statement: 
 https://youtu.be/J8-qwAzsvn4
