@@ -19,8 +19,7 @@
 
   -
   
-#### 5.)
-***
+#### 5.)Information collected by various source
  
 |_**Sl. No.**_|_**Components/Parts used**_|_**Mechanism/Working principle involved**_|_**Links**_|
 |---------|-----------------------|--------------------------------------|-------|
