@@ -16,8 +16,10 @@
 #### 3.)Which all DIY projects have we gone through?
   -
 #### 4.)Which all components do you feel are needed?
-  -
+  -####
 ### 5.)
+***
+ 
 |_**Sl. No.**_|_**Components/Parts used**_|_**Mechanism/Working principle involved**_|_**Links**_|
 |---------|-----------------------|--------------------------------------|-------|
 |_|_**electronics**_|_**Mechanical**_|_|
