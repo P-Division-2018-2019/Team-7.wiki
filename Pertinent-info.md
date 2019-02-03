@@ -35,5 +35,6 @@ https://youtu.be/l99YeBOZ4Nw
 https://youtu.be/Bi65hZpZpoM
 
 #### 7.) Images related to our need statement:
-
-https://www.researchgate.net/figure/Pan-Flute-Rack_fig2_280083722
+![1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIeBEkC3HsM4OKGlr9R45e9i36h4mwm3jP-EOES8wt_6z7481gWQ)
+![2](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPZngip2KLH-gUxy_Ul4TjgVXoxlnOoqV2s3DWxSQlvW2MIWC1)
+![3](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQETUa2VLUWMo1u3hYXHsWRQoyDP-HAHrLQkBJDPhGUG52iaHnF)
