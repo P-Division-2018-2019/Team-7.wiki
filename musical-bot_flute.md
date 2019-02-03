@@ -17,6 +17,7 @@
  |8.What should be the memory capacity of musical bot?|
  |_**Functions**_|
 |9.How you want the bot to hold the flute?|
+|10.How long do you want the bot to play?|
 
 ## Identify clients objectives
 |_Sl.No_|_Objectives_|
