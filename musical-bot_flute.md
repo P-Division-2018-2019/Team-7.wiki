@@ -50,13 +50,15 @@ It should be cost effective supporting latest technology."
 
 ## **Constraints**
 
-1.The cost of musical bot should be less than Rs.4000/-
+1. The cost of musical bot should be less than Rs.4000/-
 
-2.Its maximum weight should be 5 kg.
+2. Its maximum weight should be 5 kg.
 
-3.Its size should be less than 2 feet.(length,breadth,height<2 feet)
+3. Its dimension should be 2 foot by length, 2 foot by breadth and 1.5 foot by height.
 
-4.It should play at least 5 different tunes.
+4. It should play at least 5 different tunes.
+
+5. Minimum duration of each song should be at least 2 mins.
 
 ## Problem definition version 1.2
 
