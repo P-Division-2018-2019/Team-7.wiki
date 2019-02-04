@@ -6,19 +6,19 @@
 |**Questions such as**|
 |-----------------|
 |_**Objectives**_|
- |1.For which musical instrument do you want musical bot to play?|
- |2.How much should it cost?|
- |3.Do you prefer completely automated bot?|
- |4.Do you require any additional features to be added to your musical bot?|
- |5.Which type of music should the bot play?(melody)|
+ |1. For which musical instrument do you want musical bot to play?|
+ |2. How much should it cost?|
+ |3. Do you prefer completely automated bot?|
+ |4. Do you require any additional features to be added to your musical bot?|
+ |5. Which type of music should the bot play?(melody)|
  |_**Constraints**_|
- |6.How much should it weight?|
- |7.What should be the dimensions of musical bot?|
- |8.What should be the memory capacity of musical bot?|
+ |6. How much should it weight?|
+ |7. What should be the dimensions of musical bot?|
+ |8. What should be the memory capacity of musical bot?|
  |_**Functions**_|
-|9.How you want the bot to hold the flute?|
-|10.How long do you want the bot to play a particular music?|
-|11.Do you prefer manual or automated air blow?| 
+|9. How you want the bot to hold the flute?|
+|10. How long do you want the bot to play a particular music?|
+|11. Do you prefer manual or automated air blow?| 
 
 ## Identify clients objectives
 |_Sl.No_|_Objectives_|
@@ -37,11 +37,11 @@
 
 ## Objectives in the order of decreasing value of importance.
 
- 1.Quality of sound.
+ 1. Quality of sound.
 
- 2.Cost effective.
+ 2. Cost effective.
 
- 3.Latest technology.
+ 3. Latest technology.
 
 ## Problem definition version 1.1
 
@@ -69,11 +69,11 @@ The cost of musical bot should be less than Rs.4000/-and its maximum weight shou
 
 ## **Functions**
 
-1.Musical bot should accept data from user.
+1. Musical bot should accept data from user.
 
-2.It should play music  of user's choice.
+2. It should play music  of user's choice.
 
-3.It should hold the flute.
+3. It should hold the flute.
 
 ## Problem definition version 1.3
 
