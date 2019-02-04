@@ -49,3 +49,24 @@
 #### **ELECTRONIC CONNECTIONS** 
 ![](http://diy-india.org/wp-content/uploads/2018/11/fc1-768x432.jpg)
 
+#### 7.) Information about flute
+
+A flute is a musical instrument that produces sound when a stream of air is directed against the edge of a hole, causing the air within the body of the instrument to vibrate. 
+
+## Playing Notes
+[](https://lh4.googleusercontent.com/-kHSEhGVOMoc/TWk59qZ0mTI/AAAAAAAAAEM/284yYikBgZY/s1600/fingering.JPG)
+
+
+White holes represent open holes and black holes represent holes covered with your finger.
+
+
+The Indian notation system is called "saregam".The notes are as follows:-
+* Ma (Madhyam) - no holes covered
+* Ga (Gandhar) - 1st hole covered
+* Re (rishab) - 2 holes covered 
+* Sa (Shadja) - 3 holes covered
+* Ni (Nishad) - 4 holes covered
+* Dha (Dhaivat) - 5 holes covered
+* Pa (Pancham) - 6 holes covered
+
+
