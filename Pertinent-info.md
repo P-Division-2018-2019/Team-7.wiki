@@ -36,10 +36,16 @@
 |4.|arduino|The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack and a reset button. This contains all the required support needed for microcontroller.|https://youtu.be/kiNDPIjYhZE|
 
 #### 6.) Images related to our need statement:
-![1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIeBEkC3HsM4OKGlr9R45e9i36h4mwm3jP-EOES8wt_6z7481gWQ)
+![1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIeBEkC3HsM4OKGlr9R45e9i36h4mwm3jP-EOES8wt_6z7481gWQ) 
 
-![3](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQETUa2VLUWMo1u3hYXHsWRQoyDP-HAHrLQkBJDPhGUG52iaHnF)
+#### **Air blowing mechanism**
 
-![2](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPZngip2KLH-gUxy_Ul4TjgVXoxlnOoqV2s3DWxSQlvW2MIWC1)    
+![](http://diy-india.org/wp-content/uploads/2018/11/f6-200x300.jpg) 
+![](http://diy-india.org/wp-content/uploads/2018/11/f7-768x512.jpg) 
+![](http://diy-india.org/wp-content/uploads/2018/11/f8-200x300.jpg) 
+![](http://diy-india.org/wp-content/uploads/2018/11/f9-768x512.jpg)
+![](http://diy-india.org/wp-content/uploads/2018/11/f10-768x512.jpg)
 
+#### **ELECTRONIC CONNECTIONS** 
+![](http://diy-india.org/wp-content/uploads/2018/11/fc1-768x432.jpg)
 
