@@ -12,12 +12,13 @@
  |4.Do you require any additional features to be added to your musical bot?|
  |5.Which type of music should the bot play?(melody)|
  |_**Constraints**_|
- |6.How much should it cost?|
+ |6.How much should it weight?|
  |7.What should be the dimensions of musical bot?|
  |8.What should be the memory capacity of musical bot?|
  |_**Functions**_|
 |9.How you want the bot to hold the flute?|
-|10.How long do you want the bot to play?|
+|10.How long do you want the bot to play a particular music?|
+|11.Do you prefer manual or automated air blow?| 
 
 ## Identify clients objectives
 |_Sl.No_|_Objectives_|
