@@ -54,7 +54,7 @@
 A flute is a musical instrument that produces sound when a stream of air is directed against the edge of a hole, causing the air within the body of the instrument to vibrate. 
 
 ## Playing Notes
-[](https://lh4.googleusercontent.com/-kHSEhGVOMoc/TWk59qZ0mTI/AAAAAAAAAEM/284yYikBgZY/s1600/fingering.JPG)
+![](https://lh4.googleusercontent.com/-kHSEhGVOMoc/TWk59qZ0mTI/AAAAAAAAAEM/284yYikBgZY/s1600/fingering.JPG)
 
 
 White holes represent open holes and black holes represent holes covered with your finger.
@@ -68,5 +68,138 @@ The Indian notation system is called "saregam".The notes are as follows:-
 * Ni (Nishad) - 4 holes covered
 * Dha (Dhaivat) - 5 holes covered
 * Pa (Pancham) - 6 holes covered
+This set of 7 notes can also be referred to in Indian as "SAPTA SWARA", which is the equivalent to an OCTAVE.
+
+
+![](https://lh5.googleusercontent.com/-m-aCOpzNFl8/TWlxNX_6ibI/AAAAAAAAAEs/D0KW9SJ129s/s1600/fingering1+%25281%2529.JPG)
+
+## Musical Notes 
+
+### 1.) Titanic - Indian Flute (Bansuri) Notes
+                                                              
+S R G-- mG R S R P---- G R S'DS'P
+
+S R G-- mG R S R P---- G P D P R
+
+S S S S'NS S'NS R G R S S S S'NS S'P--
+
+S S S S'NS S'NS R G R S S S S'NS S'P--
+
+S--------R--------'PP m G R G m G-- R S'NS'N
+
+'D----'P
+
+S--------R---------'PP m G R G m G-- R S'NS'N
+
+'NS R G R S----
+  
+#### Links: https://www.youtube.com/watch?time_continue=6&v=nkpteBmR60M
+
+### 2.) National Anthem - Jan gan man ( flute notes ) 
+
+Jan gan man adhinayak jay he
+
+sa re ga-2 ga-7 re ga ma
+...
+Bharat bhagyavidhata
+
+ga-3 re-3 ni re sa
+
+Punjab sindh gujraat maratha
+
+Sa pa-2 pa-8 ma dha pa
+
+Dravid utkal bang
+
+ma-3 ma-3 re ma ga
+
+Vindhya himachal yamuna ganga, ucchhal jaldhi tarang
+
+ga-2 ga-4 pa-3 ma-2
+ga-3 re-4 ni re sa
+
+Tab shubh naame jage,tab shubh aashish maage
+
+sa re ga-2 ga-2 re ga ma
+
+Gaahe tab jay gaatha
+
+ga-2 re-4 ni re sa
+
+Jan gan mangal dayak jay he
+
+pa-4 pa-3 pa-3 pa ma dha pa
+
+Bharat bhagya vidhata
+
+ma-3 ma-2 ga re ma ga 
+
+Jay he
+
+Ni ni sa
+
+Jay he
+
+Ni dha ni
+
+Jay he
+
+dha pa dha
+
+jay jay jay jay he
+
+sa-2 re-2 ga-2 re ga ma
+
+### 3.) Taare zameen par ... Main Kabhi Batlaataa Nahin indian flute (Bansuri) notes
+
+Taare zameen par
+Main Kabhi Batlaataa Nahin
+g p p m pp dp m p p
+
+Par Andhere Se Darta Hoon Main Maa
+n n n n S n dd p m p p
+
+Yun To Main Dikhlaataa Nahin
+g p p m p p dp m p p
+Taeri Parwaaha Karta Hoon Main Maa...
+d nn n nn S n dd p m p p
+
+Tujhe Sab Hain Pataa Hain Na Maa
+p p d d S S S R n S S
+
+Tujhe Sab Hain Pataaaaaaa Meri Maa
+p p d d S S S R n S S
+
+Jab Bhi Kabhi Papa Mujhe Jo Zor Se
+S R R S S R GG R R S R R S S d1
+Jhoola Jhulaaatae Hain Maa
+d1 S R R G2R S R R G
+
+Meri Nazar Dhoondhaee Tujhe Sochu Yahiiiii
+S RR S S R GGMG R R R S RR S S RSRSn2d
+
+Tu Aa Ke Thaamegi Maa
+d S R R G2S RS S
+
+### 4.) Hero Melody- Indian Flute (Bansuri) Notes 
+
+D G MGMG S 'D S 'N 'D
+
+
+'D G MGMG S 'D S 'N 'D
+
+
+'DSSS'N     ggGGM     MMDDP     P M G g S 'N
+
+
+'D G MGMG S 'D S 'N 'D
+
+#### Links: https://www.youtube.com/watch?v=NSX-Y2851aM
+
+
+
+
+ 
+
 
 
