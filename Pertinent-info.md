@@ -68,6 +68,7 @@ The Indian notation system is called "saregam".The notes are as follows:-
 * Ni (Nishad) - 4 holes covered
 * Dha (Dhaivat) - 5 holes covered
 * Pa (Pancham) - 6 holes covered
+
 This set of 7 notes can also be referred to in Indian as "SAPTA SWARA", which is the equivalent to an OCTAVE.
 
 
