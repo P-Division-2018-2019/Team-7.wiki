@@ -38,17 +38,6 @@
 #### 6.) Images related to our need statement:
 ![1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIeBEkC3HsM4OKGlr9R45e9i36h4mwm3jP-EOES8wt_6z7481gWQ) 
 
-#### **Air blowing mechanism**
-
-![](http://diy-india.org/wp-content/uploads/2018/11/f6-200x300.jpg) 
-![](http://diy-india.org/wp-content/uploads/2018/11/f7-768x512.jpg) 
-![](http://diy-india.org/wp-content/uploads/2018/11/f8-200x300.jpg) 
-![](http://diy-india.org/wp-content/uploads/2018/11/f9-768x512.jpg)
-![](http://diy-india.org/wp-content/uploads/2018/11/f10-768x512.jpg)
-
-#### **ELECTRONIC CONNECTIONS** 
-![](http://diy-india.org/wp-content/uploads/2018/11/fc1-768x432.jpg)
-
 #### 7.) Information about flute
 
 A flute is a musical instrument that produces sound when a stream of air is directed against the edge of a hole, causing the air within the body of the instrument to vibrate. 
@@ -196,6 +185,22 @@ D G MGMG S 'D S 'N 'D
 'D G MGMG S 'D S 'N 'D
 
 #### Links: https://www.youtube.com/watch?v=NSX-Y2851aM
+
+### flute
+
+First is to make a PVC flute. A ready-made flute can also be used but making is more fun and you can have more control over design.
+Second is to make hardware that plays the flute. this includes preparing electronics and mechanical arrangement.
+The third part is to make a program to play the song. this includes not only song but also creating a program/function that is required to write the song.
+
+### **Air Blower**
+![](http://diy-india.org/wp-content/uploads/2018/11/f9-768x512.jpg)
+![](http://diy-india.org/wp-content/uploads/2018/11/f10-768x512.jpg)
+
+### **Hole Covering**
+![](http://diy-india.org/wp-content/uploads/2018/11/f11-768x512.jpg)
+![](http://diy-india.org/wp-content/uploads/2018/11/f15-300x200.jpg)
+![](http://diy-india.org/wp-content/uploads/2018/11/f19-300x200.jpg)
+
 
 
 
