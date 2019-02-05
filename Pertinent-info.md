@@ -14,7 +14,13 @@
    Inventor: Jacques de Vaucanson
 
 #### 3.)Which all DIY projects have we gone through?
-  -
+  https://youtu.be/J8-qwAzsvn4
+
+https://youtu.be/l99YeBOZ4Nw
+
+https://youtu.be/Rq7Ak1pPGBI
+
+https://youtu.be/kiNDPIjYhZE
 #### 4.)Which all components do you feel are needed?
  *A flute.
 
