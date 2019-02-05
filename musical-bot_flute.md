@@ -54,7 +54,7 @@ It should be cost effective supporting latest technology and it should be portab
 
 2. Its maximum weight should be 5 kg.
 
-3. Its dimension should be less than 2 feet in all dimensions.
+3. Its dimension should be less than 2*2*2 feet in dimensions.
 
 4. It should play at least 3 different tunes.
 
@@ -62,7 +62,7 @@ It should be cost effective supporting latest technology and it should be portab
 
 ## Problem definition version 1.2
 
-  "Design a musical bot which should play flute and produce good quality of sound. It should be cost effective supporting latest technology.It should be portable and ease to use. The cost of musical bot should be less than Rs.4000/-and its maximum weight should be 5 kg. The size should be less than 2 feet in  all dimensions and should play at least 3 different tunes with each tune duration of two minutes."
+  "Design a musical bot which should play flute and produce good quality of sound. It should be cost effective supporting latest technology.It should be portable and ease to use. The cost of musical bot should be less than Rs.4000/-and its maximum weight should be 5 kg. The size should be less than 2*2*2 feet in dimensions and should play at least 3 different tunes with each tune duration of two minutes."
 
 ## **Functions**
 
@@ -76,4 +76,4 @@ It should be cost effective supporting latest technology and it should be portab
 
 ## Problem definition version 1.3
 
-"Design an attractive musical bot which can play flute with good quality of sound. It should be cost effective, supporting latest technology.It should be portable and ease to use. It should accept data from user and play music of their choice. It should hold the flute and automatic air blow should be provided. The cost of bot should be less than  Rs.4000/- and  its maximum weight should be 5 kg. The size of bot should be less than 2 feet in all dimensions and should play at least 3 different tunes with each tune duration of two minutes."
+"Design an attractive musical bot which can play flute with good quality of sound. It should be cost effective, supporting latest technology.It should be portable and ease to use. It should accept data from user and play music of their choice. It should hold the flute and automatic air blow should be provided. The cost of bot should be less than  Rs.4000/- and  its maximum weight should be 5 kg. The size of bot should be less than 2*2*2 feet in dimensions and should play at least 3 different tunes with each tune duration of two minutes."
