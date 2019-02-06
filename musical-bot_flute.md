@@ -11,6 +11,7 @@
  |3. Do you prefer completely automated bot?|
  |4. Do you require any additional features to be added to your musical bot?|
  |5. Which type of music should the bot play?(melody)|
+ |6. Should it be portable?|
  |_**Constraints**_|
  |6. How much should it weight?|
  |7. What should be the dimensions of musical bot?|
@@ -54,7 +55,7 @@ It should be cost effective supporting latest technology and it should be portab
 
 2. Its maximum weight should be 5 kg.
 
-3. Its dimension should be less than 2*2*2 feet in dimensions.
+3. Its dimension should be less than 2 * 2 * 2 feet in dimensions.
 
 4. It should play at least 3 different tunes.
 
@@ -68,12 +69,10 @@ It should be cost effective supporting latest technology and it should be portab
 
 1. Musical bot should accept data from user.
 
-2. It should play music  of user's choice.
+2. It should hold the flute.
 
-3. It should hold the flute.
-
-4. Automatic air blow should be provided. 
+3. Automatic air blow should be provided. 
 
 ## Problem definition version 1.3
 
-"Design an attractive musical bot which can play flute with good quality of sound. It should be cost effective, supporting latest technology.It should be portable and ease to use. It should accept data from user and play music of their choice. It should hold the flute and automatic air blow should be provided. The cost of bot should be less than  Rs.4000/- and  its maximum weight should be 5 kg. The size of bot should be less than 2*2*2 feet in dimensions and should play at least 3 different tunes with each tune duration of two minutes."
+"Design an attractive musical bot which can play flute with good quality of sound. It should be cost effective, supporting latest technology.It should be portable and ease to use. It should accept data from user and play music of their choice. It should hold the flute and automatic air blow should be provided. The cost of bot should be less than  Rs.4000/- and  its maximum weight should be 5 kg. The size of bot should be less than 2 * 2 * 2 feet in dimensions and should play at least 3 different tunes, with each tune duration of two minutes."
