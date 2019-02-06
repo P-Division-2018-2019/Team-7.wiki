@@ -34,7 +34,7 @@
 |-------------|--------------|----------------|------------------|--------|----|-----|
 |Cost effective|***|0|1|1|1|3|
 |Quality of sound|1|***|1|1|1|4|
-|Latest technology|0|0|***|0|1|2|
+|Latest technology|0|0|***|1|1|2|
 |Portable |0|0|0|***|1|1|
 |Ease of use|0|0|0|0|***|0|
 
@@ -53,7 +53,7 @@
 ## Problem definition version 1.1
 
 "Design a musical bot which should play flute and produce good quality of sound.
-It should be cost effective supporting latest technology and it should be portable and ease to use."
+It should be cost effective supporting latest technology and it should be portable and ease of use."
 
 ## **Constraints**
 
@@ -69,7 +69,7 @@ It should be cost effective supporting latest technology and it should be portab
 
 ## Problem definition version 1.2
 
-  "Design a musical bot which should play flute and produce good quality of sound. It should be cost effective supporting latest technology.It should be portable and ease to use. The cost of musical bot should be less than Rs.4000/-and its maximum weight should be 5 kg. The size should be less than (2 * 2 * 2) feet in dimensions and should play at least 3 different tunes with each tune duration of one minutes."
+  "Design a musical bot which should play flute and produce good quality of sound. It should be cost effective supporting latest technology.It should be portable and ease of use. The cost of musical bot should be less than Rs.4000/-and its maximum weight should be 5 kg. The size should be less than (2 * 2 * 2) feet in dimensions and should play at least 3 different tunes with each tune duration of one minutes."
 
 ## **Functions**
 
