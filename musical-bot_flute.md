@@ -30,11 +30,13 @@
 |4|It should support music on mobile display.|
 |5|It should produce good quality of sound.(no disturbance or harsh sound)|
 ## Pair-wise Comparison Chart.
-|_Objectives_|Cost effective|Quality of sound|Latest technology|Score|
-|-------------|--------------|----------------|------------------|----|
-|Cost effective|***|0|1|1|
-|Quality of sound|1|***|1|2|
-|Latest technology|0|0|***|0|
+|_Objectives_|Cost effective|Quality of sound|Latest technology|Portable|Score|
+|-------------|--------------|----------------|------------------|--------|----|
+|Cost effective|***|0|1|1|2|
+|Quality of sound|1|***|1|1|3|
+|Latest technology|0|0|***|0|1|
+|Portable|0|0|0|***|0|
+
 
 ## Objectives in the order of decreasing value of importance.
 
@@ -43,6 +45,8 @@
  2. Cost effective.
 
  3. Latest technology.
+
+4. Portable.
 
 ## Problem definition version 1.1
 
@@ -55,7 +59,7 @@ It should be cost effective supporting latest technology and it should be portab
 
 2. Its maximum weight should be 5 kg.
 
-3. Its dimension should be less than 2 * 2 * 2 feet in dimensions.
+3. Its dimension should be less than (2 * 2 * 2) feet in dimensions.
 
 4. It should play at least 3 different tunes.
 
@@ -63,7 +67,7 @@ It should be cost effective supporting latest technology and it should be portab
 
 ## Problem definition version 1.2
 
-  "Design a musical bot which should play flute and produce good quality of sound. It should be cost effective supporting latest technology.It should be portable and ease to use. The cost of musical bot should be less than Rs.4000/-and its maximum weight should be 5 kg. The size should be less than 2*2*2 feet in dimensions and should play at least 3 different tunes with each tune duration of two minutes."
+  "Design a musical bot which should play flute and produce good quality of sound. It should be cost effective supporting latest technology.It should be portable and ease to use. The cost of musical bot should be less than Rs.4000/-and its maximum weight should be 5 kg. The size should be less than (2 * 2 * 2) feet in dimensions and should play at least 3 different tunes with each tune duration of two minutes."
 
 ## **Functions**
 
