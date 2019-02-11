@@ -5,5 +5,5 @@
 | Inputs  |     Outputs      |
 |---------|------------------|
 |1. AC source|Notify that source is connected|
-|3. Switch on the system|display the list of music|
-|4. Select music|play music|
+|2. Switch on the system|display the list of music|
+|3. Select music|play music|
