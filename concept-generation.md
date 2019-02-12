@@ -4,9 +4,20 @@
 
 | Inputs  |     Outputs      |
 |---------|------------------|
-|1. AC source|Notify that source is connected|
-|2. Switch on the system|display the list of music|
-|3. Select music|play music|
+|1. AC source|1.music|
+|2. Select the  music|2.playlist|
+|3. Air through blower|3.Air through the holes of flute|
 
+## Functions of the musical bot:
+  1.Code authentication
+2.Holding the flute
+3.air blower 
+
+|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|---------|------|------|------|------|
+|1.Flute|wooden|metal|plastic|fiber|
+|2.Holding the flute|robotic arms|fixing on board|placing vertical|rotatable stand|
+|3.closing of holes|brushes|plates|robotic arms|rubber cap|
+|4.Accepting data|voice detection|touch screen|button system|code system|
 
 ![](https://user-images.githubusercontent.com/46949704/52658865-189f5700-2f22-11e9-8d76-18c8996ce4f5.jpg)
