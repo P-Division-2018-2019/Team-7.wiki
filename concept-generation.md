@@ -8,3 +8,4 @@
 |2. Switch on the system|display the list of music|
 |3. Select music|play music|
 https://user-images.githubusercontent.com/46949704/52658865-189f5700-2f22-11e9-8d76-18c8996ce4f5.jpg
+![](https://user-images.githubusercontent.com/46949704/52658865-189f5700-2f22-11e9-8d76-18c8996ce4f5.jpg)
