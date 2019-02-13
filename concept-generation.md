@@ -30,7 +30,7 @@ Morphological chart
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------| 
 |1.Accepting data|voice detection|touch screen|button system|remote control|
-|2.Holding the flute|robotic arms|fixing on board|placing vertical|rotatable stand|
+|2.Holding the flute|robotic arms|fixing on board|placing horizontal|rotatable stand|
 |3.Blocking of holes|brushes|plates|robotic arms|rubber cap|
 |4.Flute|wooden|metal|plastic|fiber|
 
