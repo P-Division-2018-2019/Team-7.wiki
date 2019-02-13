@@ -15,11 +15,15 @@ black box representation
    2.Holding the flute
    3.air blower
 
+Functional tree
 
 ![](https://user-images.githubusercontent.com/46949745/52695931-ba12c100-2f93-11e9-8409-6e621ceb7793.png)
 
+Glass box representation
+
 ![](https://user-images.githubusercontent.com/46949745/52695879-98193e80-2f93-11e9-803d-c19d5703c5c5.png)
 
+Morphological chart
 
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------| 
@@ -28,10 +32,12 @@ black box representation
 |3.Blocking of holes|brushes|plates|robotic arms|rubber cap|
 |4.Flute|wooden|metal|plastic|fiber|
 
-Design 1
+Design 1 
+
 ![](https://user-images.githubusercontent.com/46949704/52658865-189f5700-2f22-11e9-8d76-18c8996ce4f5.jpg)]
 
 Design 2
+
 ![](https://user-images.githubusercontent.com/46949745/52693079-bed37700-2f8b-11e9-9e07-85e57d88332a.jpg)
 
 Design 3
