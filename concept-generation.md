@@ -10,7 +10,7 @@
 
 black box representation
   
-
+![](![img_20190213_142608 1](https://user-images.githubusercontent.com/46949745/52699368-9c495a00-2f9b-11e9-9ec8-a641a830e0ea.jpg))
 
 ## Functions of the musical bot:
    1.Code authentication
