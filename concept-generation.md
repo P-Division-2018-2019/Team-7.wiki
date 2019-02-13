@@ -20,4 +20,11 @@
 |3.Blocking of holes|brushes|plates|robotic arms|rubber cap|
 |4.Flute|wooden|metal|plastic|fiber|
 
+Design 1
 ![](https://user-images.githubusercontent.com/46949704/52658865-189f5700-2f22-11e9-8d76-18c8996ce4f5.jpg)]
+
+Design 2
+![](https://user-images.githubusercontent.com/46949745/52693079-bed37700-2f8b-11e9-9e07-85e57d88332a.jpg)
+
+Design 3
+Design 4
