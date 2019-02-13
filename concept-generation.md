@@ -9,6 +9,8 @@
 |3. Air through blower|3.Air through the holes of flute|
 
 black box representation
+  
+
 
 ## Functions of the musical bot:
    1.Code authentication
