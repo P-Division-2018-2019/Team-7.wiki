@@ -8,10 +8,18 @@
 |2. Select the  music|2.playlist|
 |3. Air through blower|3.Air through the holes of flute|
 
+black box representation
+
 ## Functions of the musical bot:
    1.Code authentication
    2.Holding the flute
    3.air blower
+
+![](https://user-images.githubusercontent.com/46949745/52695879-98193e80-2f93-11e9-803d-c19d5703c5c5.png)
+
+![](https://user-images.githubusercontent.com/46949745/52695931-ba12c100-2f93-11e9-8409-6e621ceb7793.png)
+
+
 
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------| 
@@ -28,7 +36,6 @@ Design 2
 
 Design 3
 
-![](https://user-images.githubusercontent.com/46949845/52697356-248d1800-2f26-11e9-84f1-eada48952f16.jpg)
 
 ![](https://user-images.githubusercontent.com/46949845/52697356-248d1800-2f26-11e9-84f1-eada48952f16.jpg)
 
@@ -36,6 +43,6 @@ Design 4
 
 ![](https://user-images.githubusercontent.com/46949745/52698272-2a701100-2f99-11e9-867c-131f45869465.jpg)
 
-![](https://user-images.githubusercontent.com/46949745/52695879-98193e80-2f93-11e9-803d-c19d5703c5c5.png)
 
-![](https://user-images.githubusercontent.com/46949745/52695931-ba12c100-2f93-11e9-8409-6e621ceb7793.png)
+
+
