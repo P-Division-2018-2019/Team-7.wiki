@@ -9,13 +9,12 @@
 |3. Air through blower|3.Air through the holes of flute|
 
 ## Functions of the musical bot:
-  1.Code authentication
-2.Holding the flute
-3.air blower 
+   1.Code authentication
+   2.Holding the flute
+   3.air blower
 
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------| 
-
 |1.Accepting data|voice detection|touch screen|button system|remote control|
 |2.Holding the flute|robotic arms|fixing on board|placing vertical|rotatable stand|
 |3.Blocking of holes|brushes|plates|robotic arms|rubber cap|
