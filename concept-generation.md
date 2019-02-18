@@ -23,7 +23,7 @@ Functional tree
 
 Glass box representation
 
-![](![img_20190218_172320](https://user-images.githubusercontent.com/46949704/52949675-f898e900-33a2-11e9-83e3-c7b9e60f82cd.jpg))
+![](https://user-images.githubusercontent.com/46949704/52950189-62fe5900-33a4-11e9-9952-9054ed9d8f68.jpg)
 
 Morphological chart
 
