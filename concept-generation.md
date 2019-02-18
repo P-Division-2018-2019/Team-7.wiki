@@ -38,6 +38,7 @@ Design 1
 
 ![](https://user-images.githubusercontent.com/46949704/52658865-189f5700-2f22-11e9-8d76-18c8996ce4f5.jpg)]
 
+
 Design 2
 
 ![](https://user-images.githubusercontent.com/46949745/52693079-bed37700-2f8b-11e9-9e07-85e57d88332a.jpg)
@@ -50,6 +51,62 @@ Design 3
 Design 4
 
 ![](https://user-images.githubusercontent.com/46949745/52698272-2a701100-2f99-11e9-867c-131f45869465.jpg)
+
+## Weightage for the stated objectives
+
+|Objectives|Weightage|
+|----------|---------|
+|Cost|6|
+|Quality|9|
+|Latest technology|3|
+|Portable|4|
+|Ease of use|8|
+
+
+PUGH chart
+
+|Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
+|------|-----|----|----|-----|-----|
+|Cost|6|+|--|Datum|0|
+|Quality|9|++|+|Datum|+|
+|latest Technology|3|+|++|Datum|-|
+|Portable|4|0|--|Datum|+|
+|Ease of use|8|-|-|Datum|0|
+|+Score||27|15|0|13|
+|-Score||8|28|0|13|
+|Total||19|13|0|10|
+
+The Best Concept selected is Design Idea 1.
+
+|Design Idea No.|Objective|Score given|Justification|
+|-----|-------|------|-----|
+||Cost|6||
+||Quality|18||
+|1|Latest technology|3||
+||Portability|0||
+||Ease of use|-8||
+|_________|_________|________|________|
+||Cost|-12||
+||Quality|9||
+|2|Latest technology|6||
+||Portability|-8||
+||Ease of use|-8||
+|_________|_________|________|________|
+||Cost|0||
+||Quality|0||
+|3|Latest technology|0||
+||Portability|0||
+||Ease of use|0||
+|_________|_________|________|________|
+||Cost|0||
+||Quality|9||
+|4|Latest technology|-3||
+||Portability|4||
+||Ease of use|0||
+
+
+
+
 
 
 
