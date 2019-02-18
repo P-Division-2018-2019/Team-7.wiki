@@ -19,6 +19,9 @@ black box representation
 
 Functional tree
 
+![](![img_20190218_172347](https://user-images.githubusercontent.com/46949704/52949763-3dbd1b00-33a3-11e9-8a30-2e3d5b283a72.jpg))
+
+
 ![](https://user-images.githubusercontent.com/46949745/52695931-ba12c100-2f93-11e9-8409-6e621ceb7793.png)
 
 Glass box representation
