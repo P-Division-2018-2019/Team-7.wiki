@@ -21,14 +21,9 @@ Functional tree
 
 ![](![img_20190218_172347](https://user-images.githubusercontent.com/46949704/52949763-3dbd1b00-33a3-11e9-8a30-2e3d5b283a72.jpg))
 
-
-![](https://user-images.githubusercontent.com/46949745/52695931-ba12c100-2f93-11e9-8409-6e621ceb7793.png)
-
 Glass box representation
 
 ![](![img_20190218_172320](https://user-images.githubusercontent.com/46949704/52949675-f898e900-33a2-11e9-83e3-c7b9e60f82cd.jpg))
-
-![](![img_20190213_130454 1](https://user-images.githubusercontent.com/46949745/52699673-56d95c80-2f9c-11e9-8e89-578938cc29ce.jpg))
 
 Morphological chart
 
