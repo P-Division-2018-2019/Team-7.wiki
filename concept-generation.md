@@ -80,23 +80,23 @@ The Best Concept selected is Design Idea 1.
 
 |Design Idea No.|Objective|Score given|Justification|
 |-----|-------|------|-----|
-||Cost|6||
-||Quality|18||
-|1|Latest technology|3||
-||Portability|0||
-||Ease of use|-8||
+||Cost|6|As compared to datum it is cheap|
+||Quality|18|it produces good quality sound compared to datum|
+|1|Latest technology|3|some new technology are used like voice detection for input|
+||Portability|0|same as datum|
+||Ease of use|-8|it is bit difficult to use|
 |_________|_________|________|________|
-||Cost|-12||
-||Quality|9||
-|2|Latest technology|6||
-||Portability|-8||
-||Ease of use|-8||
+||Cost|-12|It costs more compared datum|
+||Quality|9|Quality of sound is better compared to datum|
+|2|Latest technology|6|New technology like touch screen is used|
+||Portability|-8|Too heavy shift|
+||Ease of use|-8|Not so easy to use|
 |_________|_________|________|________|
-||Cost|0||
-||Quality|0||
-|3|Latest technology|0||
-||Portability|0||
-||Ease of use|0||
+||Cost|0|-|
+||Quality|0|-|
+|3|Latest technology|0|-|
+||Portability|0|-|
+||Ease of use|0|-|
 |_________|_________|________|________|
 ||Cost|0||
 ||Quality|9||
