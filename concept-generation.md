@@ -104,6 +104,11 @@ The Best Concept selected is Design Idea 1.
 ||Portability|4|Compared to datum it is light in weight and easily portable.|
 ||Ease of use|0|As it is automatic only one click of finger is required for bot to start working.|
 
+## The Best Concept selected is  Design Idea 1.
+
+![]((https://user-images.githubusercontent.com/46949704/52658865-189f5700-2f22-11e9-8d76-18c8996ce4f5.jpg)])
+
+
 
 
 
