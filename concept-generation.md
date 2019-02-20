@@ -8,23 +8,31 @@
 |2. Select the  music|2.playlist|
 |3. Air through blower|3.Air through the holes of flute|
 
+
+***
+
+
 ### Black Box Representation
   
 ![img_20190213_142608 1](https://user-images.githubusercontent.com/46949745/52699368-9c495a00-2f9b-11e9-9ec8-a641a830e0ea.jpg)
 
+
 ## Functions of the musical bot:
-   1.Code authentication
-   2.Holding the flute
-   3.Air blower
-   4.Playing flute
+ 1.Code authentication
+ 2.Holding the flute
+ 3.Air blower
+ 4.Playing flute
+
 
 ## Functional Tree
 
 ![](https://user-images.githubusercontent.com/46949704/52950298-b8d30100-33a4-11e9-9842-79d89b8b9140.jpg)
 
+
 ## Glass Box Representation
 
 ![](https://user-images.githubusercontent.com/46949704/52950189-62fe5900-33a4-11e9-9952-9054ed9d8f68.jpg)
+
 
 ## Morphological Chart
 
@@ -35,25 +43,29 @@
 |3.Blocking of holes|brushes|plates|robotic arms|rubber cap|
 |4.Flute|wooden|metal|plastic|fiber|
 
+
 ## Design 1 
 
 ![](https://user-images.githubusercontent.com/46949704/52658865-189f5700-2f22-11e9-8d76-18c8996ce4f5.jpg)
+
 
 
 ## Design 2
 
 ![](https://user-images.githubusercontent.com/46949745/52693079-bed37700-2f8b-11e9-9e07-85e57d88332a.jpg)
 
+
 ## Design 3
 
-
 ![](https://user-images.githubusercontent.com/46949845/52697356-248d1800-2f26-11e9-84f1-eada48952f16.jpg)
+
 
 ## Design 4
 
 ![](https://user-images.githubusercontent.com/46949745/52698272-2a701100-2f99-11e9-867c-131f45869465.jpg)
 
-## Weightage for the stated objectives
+
+## Weightage for the Stated Objectives
 
 |Objectives|Weightage|
 |----------|---------|
@@ -77,7 +89,7 @@
 |-Score||8|28|0|13|
 |Total||19|13|0|10|
 
-The Best Concept selected is Design Idea 1.
+### The Best Concept selected is Design Idea 1.
 
 |Design Idea No.|Objective|Score given|Justification|
 |-----|-------|------|-----|
@@ -105,13 +117,15 @@ The Best Concept selected is Design Idea 1.
 ||Portability|4|Compared to datum it is light in weight and easily portable.|
 ||Ease of use|0|As it is automatic only one click of finger is required for bot to start working.|
 
-### The Best Concept selected is  Design Idea 1.
+#### The Best Concept selected is  Design Idea 1.
 
 ![](![]((https://user-images.githubusercontent.com/46949704/52658865-189f5700-2f22-11e9-8d76-18c8996ce4f5.jpg)]))
+
 
 ## Clustering of Sub-Functions into Sub-System in Glass Box
 
 ![](https://user-images.githubusercontent.com/46949702/53098603-050b7600-354a-11e9-8b1f-4386b69ad376.jpg)
+
 
 ## Identified list of Sub-Systems
 1. Display
@@ -119,15 +133,18 @@ The Best Concept selected is Design Idea 1.
 3. Data authentication
 4. Playing flute
 
+
 ## Functional tree v/s Component hierarchy
 
 ### Functional tree
 
 ![](https://user-images.githubusercontent.com/46949704/52950298-b8d30100-33a4-11e9-9842-79d89b8b9140.jpg)
 
+
 ### Component hierarchy
 
 ![](https://user-images.githubusercontent.com/46949702/53100056-186c1080-354d-11e9-86aa-e08dc2ceef9d.jpg)
+
 
 ## System Interaction Details for all Sub Systems
 
@@ -184,7 +201,6 @@ There is electrical energy transmitted between data authentication system to pla
 
 #### Explanation:
 Electrical signals and energy is tranferred between playing flute system and display system. 
-
 
 
 
