@@ -126,7 +126,7 @@ The Best Concept selected is Design Idea 1.
 
 ### Component hierarchy
 
-
+![](https://user-images.githubusercontent.com/46949702/53100056-186c1080-354d-11e9-86aa-e08dc2ceef9d.jpg)
 
 
 
