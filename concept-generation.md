@@ -37,7 +37,7 @@
 
 ## Design 1 
 
-![](https://user-images.githubusercontent.com/46949704/52658865-189f5700-2f22-11e9-8d76-18c8996ce4f5.jpg)]
+![](https://user-images.githubusercontent.com/46949704/52658865-189f5700-2f22-11e9-8d76-18c8996ce4f5.jpg)
 
 
 ## Design 2
@@ -162,7 +162,7 @@ There is electrical energy transmitted from display system to data authenticatio
 |Spatial Interaction|No|No|No|
 
 #### Explanation:
-There is no interaction between display system and other systems.
+There is no interaction between holding flute system with other systems.
 
 #### Data Authentication Sub-System
 |               | Display Sub-System|Holding Flute Sub-System|Playing Flute Sub-System|
@@ -178,7 +178,7 @@ There is electrical energy transmitted between data authentication system to pla
 |               | Display Sub-System|Holding Flute Sub-System|Data Authentication Sub-System|
 |---------------|------------|------------|------------|
 |Energy Intraction|Yes|No|No|
-|Data Interaction|Yes|NO|No|
+|Data Interaction|Yes|No|No|
 |Material Interaction|No|No|No|
 |Spatial Interaction|No|No|No|
 
