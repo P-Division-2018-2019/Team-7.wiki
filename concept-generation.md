@@ -8,24 +8,25 @@
 |2. Select the  music|2.playlist|
 |3. Air through blower|3.Air through the holes of flute|
 
-black box representation
+### Black Box Representation
   
-![img_20190213_142608 1](https://user-images.githubusercontent.com/46949745/52699368-9c495a00-2f9b-11e9-9ec8-a641a830e0ea.jpg))
+![img_20190213_142608 1](https://user-images.githubusercontent.com/46949745/52699368-9c495a00-2f9b-11e9-9ec8-a641a830e0ea.jpg)
 
 ## Functions of the musical bot:
    1.Code authentication
    2.Holding the flute
-   3.air blower
+   3.Air blower
+   4.Playing flute
 
-Functional tree
+## Functional Tree
 
 ![](https://user-images.githubusercontent.com/46949704/52950298-b8d30100-33a4-11e9-9842-79d89b8b9140.jpg)
 
-Glass box representation
+## Glass Box Representation
 
 ![](https://user-images.githubusercontent.com/46949704/52950189-62fe5900-33a4-11e9-9952-9054ed9d8f68.jpg)
 
-Morphological chart
+## Morphological Chart
 
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |---------|------|------|------|------| 
@@ -34,21 +35,21 @@ Morphological chart
 |3.Blocking of holes|brushes|plates|robotic arms|rubber cap|
 |4.Flute|wooden|metal|plastic|fiber|
 
-Design 1 
+## Design 1 
 
 ![](https://user-images.githubusercontent.com/46949704/52658865-189f5700-2f22-11e9-8d76-18c8996ce4f5.jpg)]
 
 
-Design 2
+## Design 2
 
 ![](https://user-images.githubusercontent.com/46949745/52693079-bed37700-2f8b-11e9-9e07-85e57d88332a.jpg)
 
-Design 3
+## Design 3
 
 
 ![](https://user-images.githubusercontent.com/46949845/52697356-248d1800-2f26-11e9-84f1-eada48952f16.jpg)
 
-Design 4
+## Design 4
 
 ![](https://user-images.githubusercontent.com/46949745/52698272-2a701100-2f99-11e9-867c-131f45869465.jpg)
 
@@ -63,7 +64,7 @@ Design 4
 |Ease of use|8|
 
 
-PUGH chart
+## PUGH chart
 
 |Objectives|Weightage|Design 1|Design 2|Design 3|Design 4|
 |------|-----|----|----|-----|-----|
@@ -104,15 +105,15 @@ The Best Concept selected is Design Idea 1.
 ||Portability|4|Compared to datum it is light in weight and easily portable.|
 ||Ease of use|0|As it is automatic only one click of finger is required for bot to start working.|
 
-## The Best Concept selected is  Design Idea 1.
+### The Best Concept selected is  Design Idea 1.
 
 ![](![]((https://user-images.githubusercontent.com/46949704/52658865-189f5700-2f22-11e9-8d76-18c8996ce4f5.jpg)]))
 
-## clustering of sub-functions into sub-system in glass box
+## Clustering of Sub-Functions into Sub-System in Glass Box
 
 ![](https://user-images.githubusercontent.com/46949702/53098603-050b7600-354a-11e9-8b1f-4386b69ad376.jpg)
 
-## Identified list of sub-systems
+## Identified list of Sub-Systems
 1. Display
 2. Holding flute
 3. Data authentication
