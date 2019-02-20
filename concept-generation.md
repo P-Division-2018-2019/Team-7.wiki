@@ -141,9 +141,9 @@ The Best Concept selected is Design Idea 1.
 
 #### Interaction Details:
 
-#### Display System
+#### Display System- Sub System 1
 |               | Holding Flute System|Data Authentication System|Playing Flute System|
-|---------------|------------|------------|------------|
+|---------------|--------------|---------------|--------------|
 |Energy Intraction|No|Yes|No|
 |Data Interaction|No|Yes|No|
 |Material Interaction|No|No|No|
@@ -156,30 +156,34 @@ There is electrical energy transmitted from display system to data authenticatio
 |               | Display System|Data Authentication System|Playing Flute System|
 |---------------|------------|------------|------------|
 |Energy Intraction|No|No|No|
-|Data Interaction|No|NO|No|
+|Data Interaction|No|No|No|
 |Material Interaction|No|No|No|
 |Spatial Interaction|No|No|No|
 
 #### Explanation:
 There is no interaction between display system and other systems.
 
-|               | Display System|Data Authentication System|Playing Flute System|
+#### Data Authentication System
+|               | Display System|Holding Flute System|Playing Flute System|
 |---------------|------------|------------|------------|
-|Energy Intraction|No|No|No|
-|Data Interaction|No|NO|No|
-|Material Interaction|No|No|No|
+|Energy Intraction|No|No|Yes|
+|Data Interaction|No|No|Yes|
+|Material Interaction|No|No|Yes|
 |Spatial Interaction|No|No|No|
+####Explanation:
+There is electrical energy transmitted between data authentication system to playing flute system. Electrical signals are also processed as a part of data interaction.Air is flowing in form of material between data authentication system and playing flute system. 
 
-|               | Display System|Data Authentication System|Playing Flute System|
+#### Playing Flute System
+|               | Display System|Holding Flute|Data Authentication System|
 |---------------|------------|------------|------------|
-|Energy Intraction|No|No|No|
-|Data Interaction|No|NO|No|
+|Energy Intraction|Yes|No|No|
+|Data Interaction|Yes|NO|No|
 |Material Interaction|No|No|No|
 |Spatial Interaction|No|No|No|
 
 #### Explanation:
+Electrical signals and energy is tranferred between playing flute system and display system. 
 
-#### Explanation:
 
 
 
