@@ -141,6 +141,18 @@ The Best Concept selected is Design Idea 1.
 
 #### Interaction Details:
 
+#### Display System
+|               | Holding Flute System|Data Authentication System|Playing Flute System|
+|---------------|------------|------------|------------|
+|Energy Intraction|No|Yes|No|
+|Data Interaction|No|Yes|No|
+|Material Interaction|No|No|No|
+|Spatial Interaction|No|No|No|
+
+#### Explanation:
+There is electrical energy transmitted from display system to data authentication system. Electrical signals are received at data authentication system by display system.  
+
+#### Holding Flute System
 |               | Display System|Data Authentication System|Playing Flute System|
 |---------------|------------|------------|------------|
 |Energy Intraction|No|No|No|
@@ -149,6 +161,7 @@ The Best Concept selected is Design Idea 1.
 |Spatial Interaction|No|No|No|
 
 #### Explanation:
+There is no interaction between display system and other systems.
 
 |               | Display System|Data Authentication System|Playing Flute System|
 |---------------|------------|------------|------------|
@@ -157,14 +170,6 @@ The Best Concept selected is Design Idea 1.
 |Material Interaction|No|No|No|
 |Spatial Interaction|No|No|No|
 
-#### Explanation:
-
-|               | Display System|Data Authentication System|Playing Flute System|
-|---------------|------------|------------|------------|
-|Energy Intraction|No|No|No|
-|Data Interaction|No|NO|No|
-|Material Interaction|No|No|No|
-|Spatial Interaction|No|No|No|
 |               | Display System|Data Authentication System|Playing Flute System|
 |---------------|------------|------------|------------|
 |Energy Intraction|No|No|No|
