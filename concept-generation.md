@@ -139,6 +139,46 @@ The Best Concept selected is Design Idea 1.
 |3|Data Authentication|
 |4|Playing flute|
 
+#### Interaction Details:
+
+|               | Display System|Data Authentication System|Playing Flute System|
+|---------------|------------|------------|------------|
+|Energy Intraction|No|No|No|
+|Data Interaction|No|NO|No|
+|Material Interaction|No|No|No|
+|Spatial Interaction|No|No|No|
+
+#### Explanation:
+
+|               | Display System|Data Authentication System|Playing Flute System|
+|---------------|------------|------------|------------|
+|Energy Intraction|No|No|No|
+|Data Interaction|No|NO|No|
+|Material Interaction|No|No|No|
+|Spatial Interaction|No|No|No|
+
+#### Explanation:
+
+|               | Display System|Data Authentication System|Playing Flute System|
+|---------------|------------|------------|------------|
+|Energy Intraction|No|No|No|
+|Data Interaction|No|NO|No|
+|Material Interaction|No|No|No|
+|Spatial Interaction|No|No|No|
+|               | Display System|Data Authentication System|Playing Flute System|
+|---------------|------------|------------|------------|
+|Energy Intraction|No|No|No|
+|Data Interaction|No|NO|No|
+|Material Interaction|No|No|No|
+|Spatial Interaction|No|No|No|
+
+#### Explanation:
+
+#### Explanation:
+
+
+
+
 
 
 
