@@ -108,6 +108,27 @@ The Best Concept selected is Design Idea 1.
 
 ![](![]((https://user-images.githubusercontent.com/46949704/52658865-189f5700-2f22-11e9-8d76-18c8996ce4f5.jpg)]))
 
+## clustering of sub-functions into sub-system in glass box
+
+![](https://user-images.githubusercontent.com/46949702/53098603-050b7600-354a-11e9-8b1f-4386b69ad376.jpg)
+
+## Identified list of sub-systems
+1. Display
+2. Holding flute
+3. Data authentication
+4. Playing flute
+
+## Functional tree v/s Component hierarchy
+
+### Functional tree
+
+![](https://user-images.githubusercontent.com/46949704/52950298-b8d30100-33a4-11e9-9842-79d89b8b9140.jpg)
+
+### Component hierarchy
+
+
+
+
 
 
 
