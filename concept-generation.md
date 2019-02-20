@@ -128,6 +128,18 @@ The Best Concept selected is Design Idea 1.
 
 ![](https://user-images.githubusercontent.com/46949702/53100056-186c1080-354d-11e9-86aa-e08dc2ceef9d.jpg)
 
+## System Interaction Details for all Sub Systems
+
+### Identified Sub Systems list:
+
+|Sl.No|Sub Systems name|
+|-----|--------------------------|
+|1|Display|
+|2|Holding flute|
+|3|Data Authentication|
+|4|Playing flute|
+
+
 
 
 
