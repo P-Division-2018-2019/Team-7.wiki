@@ -143,8 +143,8 @@ The Best Concept selected is Design Idea 1.
 #### Interaction Details:
 
 #### Display System- Sub System 1
-|               | Holding Flute System|Data Authentication System|Playing Flute System|
-|---------------|--------------|---------------|--------------|
+|               | Holding Flute Sub-System|Data Authentication Sub-System|Playing Flute Sub-System|
+|---------------|---------------------|--------------------------|--------------------|
 |Energy Intraction|No|Yes|No|
 |Data Interaction|No|Yes|No|
 |Material Interaction|No|No|No|
@@ -153,8 +153,8 @@ The Best Concept selected is Design Idea 1.
 #### Explanation:
 There is electrical energy transmitted from display system to data authentication system. Electrical signals are received at data authentication system by display system.  
 
-#### Holding Flute System
-|               | Display System|Data Authentication System|Playing Flute System|
+#### Holding Flute Sub-System- Sub System 2 
+|               | Display Sub-System|Data Authentication Sub-System|Playing Flute Sub-System|
 |---------------|------------|------------|------------|
 |Energy Intraction|No|No|No|
 |Data Interaction|No|No|No|
@@ -164,18 +164,18 @@ There is electrical energy transmitted from display system to data authenticatio
 #### Explanation:
 There is no interaction between display system and other systems.
 
-#### Data Authentication System
-|               | Display System|Holding Flute System|Playing Flute System|
-|---------------|------------|------------|------------|
+#### Data Authentication Sub-System
+|               | Display Sub-System|Holding Flute Sub-System|Playing Flute Sub-System|
+|---------------|---------------|--------------------|--------------------|
 |Energy Intraction|No|No|Yes|
 |Data Interaction|No|No|Yes|
 |Material Interaction|No|No|Yes|
 |Spatial Interaction|No|No|No|
-####Explanation:
+#### Explanation:
 There is electrical energy transmitted between data authentication system to playing flute system. Electrical signals are also processed as a part of data interaction.Air is flowing in form of material between data authentication system and playing flute system. 
 
-#### Playing Flute System
-|               | Display System|Holding Flute|Data Authentication System|
+#### Playing Flute Sub-System
+|               | Display Sub-System|Holding Flute Sub-System|Data Authentication Sub-System|
 |---------------|------------|------------|------------|
 |Energy Intraction|Yes|No|No|
 |Data Interaction|Yes|NO|No|
