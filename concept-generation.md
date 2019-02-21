@@ -1,12 +1,12 @@
 ### Problem definition 
-"Design an attractive musical bot which can play flute with good quality of sound. It should be cost effective, supporting latest technology.It should be portable and ease to use. It should accept data from user and play music of their choice. It should hold the flute and automatic air blow should be provided. The cost of bot should be less than  Rs.4000/- and  its maximum weight should be 5 kg. The size of bot should be less than (2 * 2 * 2) feet in dimensions and should play at least 3 different tunes, with each tune duration of one minutes."
+"Design a system which can play flute with good quality of sound. It should be cost effective, supporting latest technology.It should be portable and ease to use. It should accept data from user and play music of their choice. It should hold the flute and automatic air blow should be provided. The cost of bot should be less than  Rs.4000/- and  its maximum weight should be 5 kg. The size of bot should be less than (2 * 2 * 2) feet in dimensions and should play at least 3 different tunes, with each tune duration of one minutes."
 
 
 | Inputs  |     Outputs      |
 |---------|------------------|
-|1. AC source|1.music|
-|2. Select the  music|2.playlist|
-|3. Air through blower|3.Air through the holes of flute|
+|1.Power(AC source)|1.sound energy|
+|2. Select the  music|2.display(playlist)|
+|3. Air from blower|3.Air through the holes of flute|
 
 
 ***
@@ -19,8 +19,8 @@
 
 ## Functions of the musical bot:
  1.Code authentication
- 2.Holding the flute
- 3.Air blower
+ 2.Holding unit
+ 3.Supplying air through blower
  4.Playing flute
 
 
@@ -129,7 +129,7 @@
 
 ## Identified list of Sub-Systems
 1. Display
-2. Holding flute
+2. Holding unit
 3. Data authentication
 4. Playing flute
 
@@ -153,14 +153,14 @@
 |Sl.No|Sub Systems name|
 |-----|--------------------------|
 |1|Display|
-|2|Holding flute|
+|2|Holding unit|
 |3|Data Authentication|
 |4|Playing flute|
 
 #### Interaction Details:
 
 #### Display System sub system
-|               | Holding Flute Sub-System|Data Authentication Sub-System|Playing Flute Sub-System|
+|               | Holding unit Sub-System|Data Authentication Sub-System|Playing Flute Sub-System|
 |---------------|---------------------|--------------------------|--------------------|
 |Energy Interaction|No|Yes|No|
 |Data Interaction|No|Yes|No|
@@ -170,7 +170,7 @@
 #### Explanation:
 There is electrical energy transmitted from display system to data authentication system. Electrical signals are received at data authentication system by display system.  
 
-#### Holding Flute Sub-System
+#### Holding unit Sub-System
 |               | Display Sub-System|Data Authentication Sub-System|Playing Flute Sub-System|
 |---------------|------------|------------|------------|
 |Energy Interaction|No|No|No|
@@ -179,10 +179,10 @@ There is electrical energy transmitted from display system to data authenticatio
 |Spatial Interaction|No|No|Yes|
 
 #### Explanation:
-There is no interaction between holding flute system with other systems.
+There is no interaction between holding unit system with other systems.
 
 #### Data Authentication Sub-System
-|               | Display Sub-System|Holding Flute Sub-System|Playing Flute Sub-System|
+|               | Display Sub-System|Holding unit Sub-System|Playing Flute Sub-System|
 |---------------|---------------|--------------------|--------------------|
 |Energy Interaction|Yes|No|Yes|
 |Data Interaction|Yes|No|Yes|
@@ -192,7 +192,7 @@ There is no interaction between holding flute system with other systems.
 There is electrical energy transmitted between data authentication system to playing flute system. Electrical signals are also processed as a part of data interaction.Air is flowing in form of material between data authentication system and playing flute system.There is energy and data interaction between data authentication system and display system  
 
 #### Playing Flute Sub-System
-|               | Display Sub-System|Holding Flute Sub-System|Data Authentication Sub-System|
+|               | Display Sub-System|Holding unit Sub-System|Data Authentication Sub-System|
 |---------------|------------|------------|------------|
 |Energy Interaction|Yes|No|No|
 |Data Interaction|Yes|No|No|
