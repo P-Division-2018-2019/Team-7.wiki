@@ -184,17 +184,17 @@ There is no interaction between holding flute system with other systems.
 #### Data Authentication Sub-System
 |               | Display Sub-System|Holding Flute Sub-System|Playing Flute Sub-System|
 |---------------|---------------|--------------------|--------------------|
-|Energy Interaction|No|No|Yes|
-|Data Interaction|No|No|Yes|
+|Energy Interaction|Yes|No|Yes|
+|Data Interaction|Yes|No|Yes|
 |Material Interaction|No|No|Yes|
 |Spatial Interaction|No|No|No|
 #### Explanation:
-There is electrical energy transmitted between data authentication system to playing flute system. Electrical signals are also processed as a part of data interaction.Air is flowing in form of material between data authentication system and playing flute system. 
+There is electrical energy transmitted between data authentication system to playing flute system. Electrical signals are also processed as a part of data interaction.Air is flowing in form of material between data authentication system and playing flute system.There is energy and data interaction between data authentication system and display system  
 
 #### Playing Flute Sub-System
 |               | Display Sub-System|Holding Flute Sub-System|Data Authentication Sub-System|
 |---------------|------------|------------|------------|
-|Energy Interaction|Yes|No|No|
+|Energy Interaction|No|No|No|
 |Data Interaction|Yes|No|No|
 |Material Interaction|No|No|No|
 |Spatial Interaction|No|No|No|
