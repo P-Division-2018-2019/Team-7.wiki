@@ -159,10 +159,10 @@
 
 #### Interaction Details:
 
-#### Display System- Sub System 1
+#### Display System sub system
 |               | Holding Flute Sub-System|Data Authentication Sub-System|Playing Flute Sub-System|
 |---------------|---------------------|--------------------------|--------------------|
-|Energy Intraction|No|Yes|No|
+|Energy Interaction|No|Yes|No|
 |Data Interaction|No|Yes|No|
 |Material Interaction|No|No|No|
 |Spatial Interaction|No|No|No|
@@ -170,10 +170,10 @@
 #### Explanation:
 There is electrical energy transmitted from display system to data authentication system. Electrical signals are received at data authentication system by display system.  
 
-#### Holding Flute Sub-System- Sub System 2 
+#### Holding Flute Sub-System
 |               | Display Sub-System|Data Authentication Sub-System|Playing Flute Sub-System|
 |---------------|------------|------------|------------|
-|Energy Intraction|No|No|No|
+|Energy Interaction|No|No|No|
 |Data Interaction|No|No|No|
 |Material Interaction|No|No|No|
 |Spatial Interaction|No|No|No|
@@ -184,7 +184,7 @@ There is no interaction between holding flute system with other systems.
 #### Data Authentication Sub-System
 |               | Display Sub-System|Holding Flute Sub-System|Playing Flute Sub-System|
 |---------------|---------------|--------------------|--------------------|
-|Energy Intraction|No|No|Yes|
+|Energy Interaction|No|No|Yes|
 |Data Interaction|No|No|Yes|
 |Material Interaction|No|No|Yes|
 |Spatial Interaction|No|No|No|
@@ -194,13 +194,13 @@ There is electrical energy transmitted between data authentication system to pla
 #### Playing Flute Sub-System
 |               | Display Sub-System|Holding Flute Sub-System|Data Authentication Sub-System|
 |---------------|------------|------------|------------|
-|Energy Intraction|Yes|No|No|
+|Energy Interaction|Yes|No|No|
 |Data Interaction|Yes|No|No|
 |Material Interaction|No|No|No|
 |Spatial Interaction|No|No|No|
 
 #### Explanation:
-Electrical signals and energy is tranferred between playing flute system and display system. 
+Electrical signals and energy is transferred between playing flute system and display system. 
 
 
 
