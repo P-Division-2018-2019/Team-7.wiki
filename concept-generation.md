@@ -175,8 +175,8 @@ There is electrical energy transmitted from display system to data authenticatio
 |---------------|------------|------------|------------|
 |Energy Interaction|No|No|No|
 |Data Interaction|No|No|No|
-|Material Interaction|No|No|No|
-|Spatial Interaction|No|No|No|
+|Material Interaction|No|No|Yes|
+|Spatial Interaction|No|No|Yes|
 
 #### Explanation:
 There is no interaction between holding flute system with other systems.
@@ -197,7 +197,7 @@ There is electrical energy transmitted between data authentication system to pla
 |Energy Interaction|Yes|No|No|
 |Data Interaction|Yes|No|No|
 |Material Interaction|No|No|No|
-|Spatial Interaction|No|No|No|
+|Spatial Interaction|No|Yes|No|
 
 #### Explanation:
 Electrical signals and energy is transferred between playing flute system and display system. 
