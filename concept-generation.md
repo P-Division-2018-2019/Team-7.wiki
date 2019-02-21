@@ -95,7 +95,7 @@
 |-----|-------|------|-----|
 ||Cost|6|As compared to datum it is cheap|
 ||Quality|18|it produces good quality sound compared to datum|
-|1|Latest technology|3|some new technology are used like voice detection for input|
+|1|Latest technology|3|some new technology are used for giving input|
 ||Portability|0|same as datum|
 ||Ease of use|-8|it is bit difficult to use|
 |_________|_________|________|________|
