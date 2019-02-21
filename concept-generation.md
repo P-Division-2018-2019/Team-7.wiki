@@ -194,7 +194,7 @@ There is electrical energy transmitted between data authentication system to pla
 #### Playing Flute Sub-System
 |               | Display Sub-System|Holding Flute Sub-System|Data Authentication Sub-System|
 |---------------|------------|------------|------------|
-|Energy Interaction|No|No|No|
+|Energy Interaction|Yes|No|No|
 |Data Interaction|Yes|No|No|
 |Material Interaction|No|No|No|
 |Spatial Interaction|No|No|No|
