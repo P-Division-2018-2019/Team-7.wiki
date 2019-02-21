@@ -102,7 +102,7 @@
 ||Cost|-12|It costs more compared datum|
 ||Quality|9|Quality of sound is better compared to datum|
 |2|Latest technology|6|New technology like touch screen is used|
-||Portability|-8|Too heavy shift|
+||Portability|-8|Too heavy to shift|
 ||Ease of use|-8|Not so easy to use|
 |_________|_________|________|________|
 ||Cost|0|-|
