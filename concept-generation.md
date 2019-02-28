@@ -112,7 +112,7 @@
 ||Ease of use|0|-|
 |_________|_________|________|________|
 ||Cost|0|It is of same cost of that of datum.|
-||Quality|9|As the datum makess huge noise beacause of blocking of holes whereas design 4 gives only music no unwanted sound is made.|
+||Quality|9|As the datum makes huge noise because of blocking of holes whereas design 4 gives only music no unwanted sound is made.|
 |4|Latest technology|-3|this does not include any latest technology. |
 ||Portability|4|Compared to datum it is light in weight and easily portable.|
 ||Ease of use|0|As it is automatic only one click of finger is required for bot to start working.|
