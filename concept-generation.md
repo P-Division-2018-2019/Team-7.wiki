@@ -205,7 +205,7 @@ Electrical signals and energy is transferred between playing flute system and di
 
 ![](file:///G:/softwares%20bvb/explo%20Circuit%20Design%20App%20for%20Makers-%20circuito.io.html)
 
-
+file:///G:/softwares%20bvb/explo%20Circuit%20Design%20App%20for%20Makers-%20circuito.io.html
 
 
 
