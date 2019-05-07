@@ -226,4 +226,4 @@ Electrical signals and energy is transferred between playing flute system and di
 
 ### BILL
 
-![](![BILL](https://user-images.githubusercontent.com/46949745/57281512-c442e800-70c8-11e9-954d-698c51b358f0.png))
+![BILL](https://user-images.githubusercontent.com/46949745/57319195-abaeee00-7119-11e9-980b-a9e6c1f3a1d8.png)
