@@ -202,9 +202,12 @@ There is electrical energy transmitted between data authentication system to pla
 #### Explanation:
 Electrical signals and energy is transferred between playing flute system and display system. 
 
-
+#### Flow  chart of display system
 ![](https://user-images.githubusercontent.com/46949745/57272858-095c1f80-70b3-11e9-915d-f8f0dfa22116.png)
 
-Assembly of flute
+#### Assembly of flute
 
-(![flute assembly](https://user-images.githubusercontent.com/46949745/57274434-e2085100-70b8-11e9-8763-d7d515ad2c7e.png)
+![flute assembly](https://user-images.githubusercontent.com/46949745/57274434-e2085100-70b8-11e9-8763-d7d515ad2c7e.png)
+
+
+#### Circuit diagram
