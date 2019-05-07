@@ -204,3 +204,5 @@ Electrical signals and energy is transferred between playing flute system and di
 
 
 ![](https://user-images.githubusercontent.com/46949745/57272858-095c1f80-70b3-11e9-915d-f8f0dfa22116.png)
+
+![](![flute assembly](https://user-images.githubusercontent.com/46949745/57274434-e2085100-70b8-11e9-8763-d7d515ad2c7e.png))
