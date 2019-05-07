@@ -210,7 +210,7 @@ Electrical signals and energy is transferred between playing flute system and di
 ![flute assembly](https://user-images.githubusercontent.com/46949745/57274434-e2085100-70b8-11e9-8763-d7d515ad2c7e.png)
 
 
-#### Circuit diagram
+#### Flowchart of flute playing mechanism
 
 
 ![](![sub sys](https://user-images.githubusercontent.com/46949845/57276075-4abde200-7055-11e9-9f54-65bcce627943.png))
